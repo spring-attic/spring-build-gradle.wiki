@@ -1,4 +1,3 @@
-
 ## S2 projects currently building on spring-build-gradle
 
 * [[Spring Integration|http://git.springsource.org/spring-integration/spring-integration/trees/master]]

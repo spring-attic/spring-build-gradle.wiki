@@ -1,83 +1,40 @@
+This release process applies to all git-based projects built using the Spring Gradle build.  For clarity the examples below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 
-## Set up release-specific properties
 
-The release process for Spring projects requires uploading to Amazon S3, deploying Maven artifacts to maven.springframework.org, ssh access to static.springframework.org for documentation uploads, and in the case of GA releases synchronization with Maven Central via SourceForge SVN.  The Spring Gradle build is designed to perform each of these tasks automatically, but certain properties are required to do so.
+## Quick summary of steps
 
-It is recommended that these properties be written to `$HOME/.gradle/gradle.properties`. This file is automatically detected by Gradle, and all properties within are included as properties of the project being built.  Putting sensitive information such as usernames and passwords in this file is superior to putting them within your project''s dedicated gradle.properties file because doing so a) does not dirty the source tree, and b) runs no risk of being inadvertently checked in.
+1. ensure `$HOME/.gradle/gradle.properties` contains required entries as described below
+1. `git clone --recursive git@git.springsource.org:spring-integration/spring-integration.git && cd spring-integration`
+1. edit `gradle.properties` and change `springIntegrationVersion` to the release version, e.g. `2.0.0.RC1`
+1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and verify the contents of the built artifacts
+1. `git commit -am'Release version 2.0.0.RC2'`
+1. `git tag v2.0.0.RC2`
+1. `./gradlew uploadArchives` and verify publication by checking doc urls, s3 uploads, etc
+1. Edit `gradle.properties` and change `springIntegrationVersion` to the next development version, e.g. `2.0.0.BUILD-SNAPSHOT`
+1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
+1. `git push && git push --tags`
+1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"`
 
-Here is an example `$HOME/.gradle/gradle.properties` file (S3 keys are bogus):
 
+## What you will need
+
+* A reasonably fast internet connection in order to upload release artifacts
+* git 1.7.2 or better
+* git write access to the project being released in order to push version changes and tags
+* Access keys to dist.springframework.org and maven.springframework.org S3 buckets in order to publish dist zip and Maven artifacts
+* Key-based SSH authentication to static.springframework.org in order to publish docs
+* Membership in the 'springorg' group on static.springframework.org
+* (GA releases only) local checkout of and write access to https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo
+* `$HOME/.gradle/gradle.properties` containing entries described below. *Change values as appropriate.*
 ```bash
 role=buildmaster
-s3AccessKey=9FBW3F5KBA219ZBTLK96
-s3SecretAccessKey=qbKaBCDEqALzx9FpdW8KT9MlqFG4MAkXbdkL8mNo
+s3AccessKey=<access-key>
+s3SecretAccessKey=<secret-key>
 sshUsername=cbeams
 sshPrivateKey=/Users/cbeams/.ssh/id_rsa
 sshHost=static.springsource.org
 remoteDocRoot=/var/www/domains/springframework.org/static/htdocs
-mavenSyncRepoDir=/tmp/m2syncRepo/
+mavenSyncRepoDir=/Users/cbeams/Work/spring-build/sourceforge-sync-repo
 ```
 
-<table>
-    <thead>
-        <th>Key</th>
-        <th>Description</th>
-    </thead>
-    <tr>
-        <td>role</td><td>setting to *buildmaster* indicates to the gradle build that certain tasks (such as uploadArchives) should be evaluated and made available</td>
-    </tr>
-    <tr>
-        <td>s3[Secret]AccessKey</td><td>Used for uploading distribution zip to Amazon s3 'dist.springframework.org' buckect. Obtain these from a SpringSource administrator.</td>
-    </tr>
-    <tr>
-        <td>sshUsername</td><td>TODO</td>
-    </tr>
-    <tr>
-        <td>sshPrivateKey</td><td>TODO</td>
-    </tr>
-    <tr>
-        <td>sshHost</td><td>TODO</td>
-    </tr>
-    <tr>
-        <td>remoteDocRoot</td><td>TODO</td>
-    </tr>
-    <tr>
-        <td>mavenSyncRepoDir</td><td>TODO</td>
-    </tr>
-</table>
-
-
-## Build locally
-
-```bash
-git clone --recursive $PROJECT_GIT_URL
-cd $PROJECT_DIR_NAME
-GRADLE_OPTS="-Xmx1024m" ./gradlew build
-```
-
-Where $PROJECT_GIT_URL is something like `git@git.springsource.org:spring-integration/spring-integration.git`, and $PROJECT_DIR_NAME is `spring-integration`.  *The Git URL used should have write access in order to push version changes and tags.*
-
-All tests should pass.
-
-
-## Increment project version
-
-Edit `gradle.properties` in the project root. and modify the `version` property as appropriate.
-`git commit -m"Releasing version 2.0.0.RC2"`
-
-
-### Inspect distribution zip contents
-
-cd into the root project''s `build` directory and unzip the distribution zip:
-```
-```
-
-### Inspect documentation zip contents
-
-cd into `docs/build` directory and unzip the distribution zip:
-```
-```
-
-## Publish
-
-`./gradlew uploadArchives`
+Contact sysadmin@springsource.com for all permissions or access-related issues.

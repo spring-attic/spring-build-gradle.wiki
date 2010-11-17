@@ -5,7 +5,7 @@ This release process applies to all git-based projects built using the Spring Gr
 
 1. ensure `$HOME/.gradle/gradle.properties` contains required entries as described below
 1. `git clone --recursive git@git.springsource.org:spring-integration/spring-integration.git && cd spring-integration`
-1. edit `gradle.properties` and change `springIntegrationVersion` to the release version, e.g. `2.0.0.RC1`
+1. edit `gradle.properties` and change `springIntegrationVersion` to the release version, e.g. `2.0.0.RC2`
 1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and verify the contents of the built artifacts
 1. `git commit -am'Release version 2.0.0.RC2'`
 1. `git tag v2.0.0.RC2`

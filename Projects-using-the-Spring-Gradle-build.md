@@ -3,7 +3,7 @@
 * [[Spring AMQP|http://git.springsource.org/spring-amqp/spring-amqp/trees/gradle]] (currently on 'gradle' branch; soon to be merged into master)
 * [[Spring Integration|http://git.springsource.org/spring-integration/spring-integration/trees/master]]
 * [[Spring Mobile|http://git.springsource.org/spring-mobile/spring-mobile/trees/master]]
-* [[Spring Mobile Android|http://git.springsource.org/spring-mobile/spring-android/trees/master]] (not yet using buildSrc as submodule)
+* [[Spring Mobile Android|http://git.springsource.org/spring-mobile/spring-android/trees/master]]
 * [[Spring Social|http://git.springsource.org/spring-social/spring-social/trees/master]]
 
 ## S2 project migrations planned

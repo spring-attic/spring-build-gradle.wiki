@@ -6,9 +6,10 @@
 * [[Spring Mobile Android|http://git.springsource.org/spring-mobile/spring-android/trees/master]]
 * [[Spring Social|http://git.springsource.org/spring-social/spring-social/trees/master]]
 
-## S2 project migrations planned
+## S2 project migrations planned / in progress
 
 * [[Spring Data (spring-data-*)|https://github.com/springsource]]
+* [[Spring Insight|http://www.springsource.org/insight]]
 
 ## S2 projects using Gradle but not (yet?) spring-build-gradle
 

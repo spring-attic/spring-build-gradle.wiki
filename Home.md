@@ -57,7 +57,7 @@ up an alias, e.g., `alias gradle=$PROJECT_ROOT/gradlew`.
 
 Currently, the shared Gradle wrapper configuration uses Gradle **0.9-rc-3**.  You may install this locally if you wish, per the installation instructions on the [[Gradle homepage|http://gradle.org]].
 
-Alternatively, OS X users may wish to install [[Homebrew|http://mxcl.github.com/homebrew/] and use `brew install gradle --HEAD` (may or may not be exactly the same version used by the wrapper).
+Alternatively, OS X users may wish to install [[Homebrew|http://mxcl.github.com/homebrew/]] and use `brew install gradle --HEAD` (may or may not be exactly the same version used by the wrapper).
 
 ### Can the build publish artifacts to the SpringSource EBR?
 
@@ -71,7 +71,7 @@ In any case, `build.gradle` scripts in the root of Spring projects will remain l
 
 Git submodules work well enough, but do have some quirks.  See [[git submodule tips]] for details.
 
-### How do I specify 'optional' or 'provided' dependencies?
+### How do I specify `optional` or `provided` dependencies?
 
 See [[support optional and provided dependencies]]
 
@@ -79,9 +79,9 @@ See [[support optional and provided dependencies]]
 
 In any of the following ways:
 
-* Navigate to the list of '[[Pages|https://github.com/SpringSource/spring-build-gradle/wiki/_pages]]' for this wiki, where you'll find an RSS feed link.
+* Navigate to the list of [[pages|https://github.com/SpringSource/spring-build-gradle/wiki/_pages]] for this wiki, where you'll find an RSS feed link.
 * Clone this wiki's [[git repository|https://github.com/SpringSource/spring-build-gradle/wiki/_access]]
-* 'Watch' this wiki repository via GitHub, and use your personalized GitHub RSS feed
+* "Watch" this wiki repository via GitHub, and use your personalized GitHub RSS feed
 
 ### How can I get help?
 

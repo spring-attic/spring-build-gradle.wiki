@@ -1,10 +1,8 @@
-
 This release process applies to all git-based projects built using the Spring Gradle build.  For clarity the steps below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 
 
-## Quick summary of steps
+## Steps
 
-1. ensure `$HOME/.gradle/gradle.properties` contains required entries as described below
 1. `git clone --recursive git@git.springsource.org:spring-integration/spring-integration.git && cd spring-integration`
 1. edit `gradle.properties` and change `springIntegrationVersion` to the release version, e.g. `2.0.0.RC2`
 1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and [[verify artifacts before publication]]

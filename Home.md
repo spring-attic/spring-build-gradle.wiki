@@ -30,6 +30,7 @@ Please note that this is not a general-purpose build for projects that *make use
 
 * [[Create your project]]
 * [[Migrate your project from Maven to Gradle]]
+* [[Tailor the build to your project needs]]
 * [[Keep your project build sources up to date]]
 * [[Release your project]]
 

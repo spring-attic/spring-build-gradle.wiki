@@ -2,8 +2,8 @@ back to [[release your project]]
 
 ## Examples
 
-* http://www.springsource.org/spring-integration
-* http://www.springsource.org/spring-amqp
+* [[http://www.springsource.org/spring-integration]]
+* [[http://www.springsource.org/spring-amqp]]
 
 ## Process
 

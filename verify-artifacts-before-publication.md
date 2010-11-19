@@ -1,4 +1,4 @@
-During the [[release process]], it is a good idea to manually sanity-check build artifacts before publishing them live.  The following is a not necessarily complete checklist of verifications you may wish to do.  This is an especially good idea if it is your first release or there have been major changes in the build since the last.
+During the [[release process|Release your project]], it is a good idea to manually sanity-check build artifacts before publishing them live.  The following is a not necessarily complete checklist of verifications you may wish to do.  This is an especially good idea if it is your first release or there have been major changes in the build since the last.
 
 ## Inspect maven artifacts
 

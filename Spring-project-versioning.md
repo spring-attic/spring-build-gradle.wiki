@@ -32,9 +32,9 @@ In general:
 release-type semantics must not vary across projects
 
 * **BUILD-SNAPSHOT**: A release currently in development.  Such artifacts are typically produced by a nightly CI build, such as [[SPR-TRUNKSNAPSHOT|http://build.springsource.org/browse/SPR-TRUNKSNAPSHOT]] or [[INT-NIGHTLY|http://build.springsource.org/browse/INT-NIGHTLY]], and deployed to http://maven.springframework.org/snapshot.
-* **M#**: A 'milestone' release.  Such artifacts are usually produced manually, following the [[release process]] and are deployed to http://maven.springframework.org/milestone.
-* **RC#**: A 'GA release candidate'.  Such artifacts are produced with the exact same [[release process]] as milestones, and are also deployed to http://maven.springframework.org/milestone.
-* **RELEASE**: A GA (Generally Available) release.  Again, produced using the same [[release process]].  In this case, deployment happens (a) to http://maven.springframework.org/release and (b) to Maven Central.
+* **M#**: A 'milestone' release.  Such artifacts are usually produced manually, following the [[release process|Release your project]] and are deployed to http://maven.springframework.org/milestone.
+* **RC#**: A 'GA release candidate'.  Such artifacts are produced with the exact same [[release process|Release your project]] as milestones, and are also deployed to http://maven.springframework.org/milestone.
+* **RELEASE**: A GA (Generally Available) release.  Again, produced using the same [[release process|Release your project]].  In this case, deployment happens (a) to http://maven.springframework.org/release and (b) to Maven Central.
 
 
 ### Order matters

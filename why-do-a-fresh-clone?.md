@@ -2,4 +2,4 @@ When releasing a project, it's a good idea to do so from a fresh clone, because 
 
 If you do not perform a fresh clone, be sure include the `clean` when building, e.g. `gradle clean build`
 
-Go back to [[release process]]
+Go back to [[release your project]]

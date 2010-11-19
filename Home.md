@@ -63,13 +63,15 @@ Alternatively, OS X users may wish to install [[Homebrew|http://mxcl.github.com/
 
 No.  Enterprise Bundle Repository (EBR) publication happens via JIRA requests.  See [[https://issuetracker.springsource.com/browse/EBR-683]] for one such request.  This process is manual because of EBR requirements on Ivy metadata.  In the future and if demand merits, the Spring Gradle build may be enhanced to generate this metadata and automate EBR publication.  See also [[OSGi support with Bundlor]].
 
-### Why did we choose to share build sources using Git submodules?
+### Why the choice to share build sources using Git submodules?
 
 Git submodules are a reasonable solution to sharing build sources in lieu of a more formal set of plugins.  Over time, as sources stabilize and Gradle's own plugin infrastructure becomes more advanced, the submodule approach may be replaced.
 
 In any case, `build.gradle` scripts in the root of Spring projects will remain largely unchanged.  The Spring Gradle build is designed to support writing completely declarative build scripts.  Whether plugins live in a shared buildSrc git submodule, or are downloaded from a repository, build scripts will change very little.
 
-Git submodules work well enough, but do have some quirks.  See [[git submodule tips]] for details.
+Furthermore, git submodules allow for easy access to build sources, and thus transparency for the build system.  While standard use cases should not require editing shared build sources, when it is required it is convenient to do so.
+
+Git submodules work well enough, but do have some quirks.  See [[git submodules]] for details.
 
 ### How do I specify `optional` or `provided` dependencies?
 

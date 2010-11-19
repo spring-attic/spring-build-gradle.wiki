@@ -58,10 +58,10 @@ Within an hour of the release, your distribution zip should be listed on the [[c
 
 ## Maven artifacts
 
-Depending on release-type, your distribution zip file should be visible in one of the following locations.  *Replace `INT` with your project's abbreviation*.
+Depending on release-type, your distribution zip file should be visible in one of the following locations.  *Replace `org/springframework/integration` as appropriate*.
 
-* [[http://shrub.appspot.com/dist.springframework.org/snapshot/INT/]]
-* [[http://shrub.appspot.com/dist.springframework.org/milestone/INT/]]
-* [[http://shrub.appspot.com/dist.springframework.org/release/INT/]]
+* [[http://shrub.appspot.com/maven.springframework.org/snapshot/org/springframework/integration/]]
+* [[http://shrub.appspot.com/maven.springframework.org/milestone/org/springframework/integration/]]
+* [[http://shrub.appspot.com/maven.springframework.org/release/org/springframework/integration/]]
 
-
+In the case of a GA release, artifacts should also have been written into your `mavenSyncRepoDir` (filesystem location specified in `$HOME/.gradle/gradle.properties`).  Run an `svn stat` in that directory to ensure the new artifacts are there.

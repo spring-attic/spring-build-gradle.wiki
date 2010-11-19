@@ -15,7 +15,7 @@ Please note that the Spring Gradle build is not a general-purpose build for proj
 
 ### For build operators
 
-* [[Get started using the build]]
+* [[Get started]]
 * [[Use Gradle effectively]]
 * [[Use Git effectively]]
 

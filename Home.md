@@ -71,7 +71,7 @@ In any case, `build.gradle` scripts in the root of Spring projects will remain l
 
 Furthermore, git submodules allow for easy access to build sources, and thus transparency for the build system.  While standard use cases should not require editing shared build sources, when it is required it is convenient to do so.
 
-Git submodules work well enough, but do have some quirks.  See [[git submodules]] for details.
+Git submodules work well enough, but do have some quirks.  See [[git submodule essentials]] for details.
 
 ### How do I specify `optional` or `provided` dependencies?
 

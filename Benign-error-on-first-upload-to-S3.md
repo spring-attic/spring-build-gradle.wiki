@@ -1,3 +1,7 @@
+back to [[release your project]]
+
+----
+
 Due to a bug in Jets3t (the library that we use to upload S3 artifacts), the first time an artifact is deployed to our maven.springframework.org S3 buckets, you will see the following error.
 
 Do not panic.  It is ugly, but benign.  Your artifacts should be in place.  Just proceed and [[verify artifacts after publication]] when the time comes.

@@ -4,7 +4,7 @@ Structurally, the build is a Gradle `[[buildSrc|http://www.gradle.org/0.9-rc-3/d
 
 It is also a documentation effort.  The goal is to clearly explain all infrastructure, practices and processes involved in creating, maintaining and releasing Spring open source projects.  This includes topics not strictly Gradle-related; for example [[Spring project versioning]] information.
 
-Please note that this is *not* a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with Gradle]].
+Please note that this is not a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with Gradle]].
 
 ## How to get answers and help
 

@@ -37,6 +37,8 @@ Following the release the link would be updated to:
 
 ## Schema files
 
+    NOTE: Pending resolution of [[GRADLE-22|https://jira.springframework.org/browse/GRADLE-22]], schema publication must be done manually.
+
 If your project maintains Spring namespace schema (XSD) files, they will be published as part of Milestone and GA releases.
 
 1. Replace `integration` as appropriate and verify timestamps at [[http://www.springframework.org/schema/integration/]].

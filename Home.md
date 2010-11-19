@@ -1,3 +1,5 @@
+    This wiki is new and pages with TODO at top are stubs. Track [[GRADLE-1|https://issues.springframework.org/browse/GRADLE-1]] to be notified of draft completion.
+
 ## What is the Spring Gradle build?
 
 Structurally, the build is a Gradle `[[buildSrc|http://www.gradle.org/0.9-rc-3/docs/userguide/userguide_single.html#sec:build_sources]]` directory shared  as a [[git submodule|git submodule essentials]]. The sources within contain Gradle tasks and plugins that address the project automation needs common to most Spring open source projects.  Individual Spring projects maintain a root `build.gradle` script that makes use of some or all of those tasks and plugins.

@@ -15,9 +15,9 @@ Please note that the Spring Gradle build is not a general-purpose build for proj
 
 ### For build operators
 
-* [[Get started developing with Gradle]]
-* Understand [[git submodule essentials]]
-* [[Gradle tips and tricks]] for effective use
+* [[Get started using the build]]
+* [[Use Gradle effectively]]
+* [[Use Git effectively]]
 
 ### For build masters
 

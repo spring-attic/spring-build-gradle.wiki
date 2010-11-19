@@ -31,7 +31,7 @@ Yes.  You can [[manage OSGi metadata]] using the Bundlor plugin.
 
 ### Can the Gradle build publish artifacts to the SpringSource EBR?
 
-No.  Enterprise Bundle Repository (EBR) publication happens via JIRA requests.  See [[EBR-683|https://issuetracker.springsource.com/browse/EBR-683]] for one such request.  This process is manual because of EBR requirements on Ivy metadata.  In the future and if demand merits, the Spring Gradle build may be enhanced to generate this metadata and automate EBR publication.  See also [[OSGi support with Bundlor]].
+No.  Enterprise Bundle Repository (EBR) publication happens via JIRA requests.  See [[EBR-683|https://issuetracker.springsource.com/browse/EBR-683]] for one such request.  This process is manual because of EBR requirements on Ivy metadata.  In the future and if demand merits, the Spring Gradle build may be enhanced to generate this metadata and automate EBR publication.
 
 ### Why the choice to share build sources using Git submodules?
 

@@ -1,4 +1,4 @@
-This release process applies to all git-based projects built using the Spring Gradle build.  It assumes that build masters are releasing projects manually on their own machines, or possibly when remotely logged into the build server.  With the resolution of [[GRADLE-24|https://jira.springframework.org/browse/GRADLE-24]], an alternate process will be published that allows for releasing projects from SpringSource's CI server.
+This release process applies to all git-based Spring projects built using the shared Gradle sources.  It assumes that build masters are releasing projects manually on their own machines, or possibly when remotely logged into the build server.  With the resolution of [[GRADLE-24|https://jira.springframework.org/browse/GRADLE-24]], an alternate process will be published that allows for releasing projects from SpringSource's CI server.
 
 
 ## What you will need

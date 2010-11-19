@@ -1,20 +1,22 @@
 ## FAQ
 
-### Which projects currently use the Spring Gradle build?
+### Which projects currently use the shared Gradle sources?
 
-See [[spring projects built with gradle]].
+See [[Spring projects built with Gradle]].
 
-### Is there IDE tooling for the Gradle build?
+### Is there IDE tooling for Gradle?
 
 There is no dedicated Gradle tooling in Eclipse or STS at this time.  Gradle ships with its own [[Swing UI|http://gradle.org/0.9-rc-3/docs/userguide/tutorial_gradle_gui.html]], and IntelliJ IDEA integrates it directly.
 
-However, Gradle itself ships with [[eclipse|http://gradle.org/0.9-rc-3/docs/userguide/eclipse_plugin.html]] and [[idea|http://gradle.org/0.9-rc-3/docs/userguide/idea_plugin.html]] plugins that generate necessary metadata for these two IDEs.  The Spring Gradle build recommends using these plugins.  See more at [[manage IDE metadata]].
+However, Gradle itself ships with [[Eclipse|http://gradle.org/0.9-rc-3/docs/userguide/eclipse_plugin.html]] and [[IDEA|http://gradle.org/0.9-rc-3/docs/userguide/idea_plugin.html]] plugins that generate necessary metadata for these two IDEs.  See more at [[manage IDE metadata]].
 
-### Does the Gradle build support publishing Maven artifacts?
+### Does Gradle support publishing Maven artifacts?
 
 Yes. The [[Gradle maven plugin|http://gradle.org/0.9-rc-3/docs/userguide/userguide_single.html#maven_plugin]] introduces tasks to the build lifecycle that generate Maven pom files based on gradle metadata.  For example, `gradle install` installs artifacts to the local m2 cache just as with `mvn install`.  `gradle uploadArchives` deploys artifacts to remote Maven repositories, much like `mvn deploy`.
 
 Gradle provides a POM customization API as well, for cases where generated artifacts need to be tweaked.
+
+The shared sources in this project configure Gradle's Maven tooling to meet the needs of deploying to SpringSource Maven repositories, as well as [[synchronizing with Maven Central|synchronize with maven central]].  See [[create your project]] for information on properly setting up Maven publication.
 
 ### How do I install Gradle?  What version do I need?
 
@@ -25,19 +27,19 @@ Currently, the shared Gradle wrapper configuration uses Gradle **0.9-rc-3**.  Yo
 
 Alternatively, OS X users may wish to install [[Homebrew|http://mxcl.github.com/homebrew/]] and use `brew install gradle --HEAD` (may or may not be exactly the same version used by the wrapper).
 
-### Does the Gradle build support OSGi metadata?
+### Do the shared Gradle sources support generating OSGi metadata?
 
-Yes.  You can [[manage OSGi metadata]] using the Bundlor plugin.
+Yes.  You can [[manage OSGi metadata]] using template.mf files and the Gradle Bundlor plugin.
 
-### Can the Gradle build publish artifacts to the SpringSource EBR?
+### Can the shared Gradle sources publish artifacts to the SpringSource EBR?
 
-No.  Enterprise Bundle Repository (EBR) publication happens via JIRA requests.  See [[EBR-683|https://issuetracker.springsource.com/browse/EBR-683]] for one such request.  This process is manual because of EBR requirements on Ivy metadata.  In the future and if demand merits, the Spring Gradle build may be enhanced to generate this metadata and automate EBR publication.
+No.  Enterprise Bundle Repository (EBR) publication happens via JIRA requests.  See [[EBR-683|https://issuetracker.springsource.com/browse/EBR-683]] for one such request.  This process is manual because of EBR requirements on Ivy metadata.  In the future and if demand merits, the shared sources may be enhanced to generate this metadata and automate EBR publication.
 
 ### Why the choice to share build sources using Git submodules?
 
 Git submodules are a reasonable solution to sharing build sources in lieu of a more formal set of plugins.  Over time, as sources stabilize and Gradle's own plugin infrastructure becomes more advanced, the submodule approach may be replaced.
 
-In any case, `build.gradle` scripts in the root of Spring projects will remain largely unchanged.  The Spring Gradle build is designed to support writing completely declarative build scripts.  Whether plugins live in a shared buildSrc git submodule, or are downloaded from a repository, build scripts will change very little.
+In any case, `build.gradle` scripts in the root of Spring projects will remain largely unchanged.  The shared Gradle sources are designed to support writing completely declarative build scripts.  Whether plugins live in a shared buildSrc git submodule, or are downloaded from a repository, build scripts will change very little.
 
 Furthermore, git submodules allow for easy access to build sources, and thus transparency for the build system.  While standard use cases should not require editing shared build sources, when it is required it is convenient to do so.
 

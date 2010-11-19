@@ -1,4 +1,4 @@
-Spring projects adhere to a strong set of rules for versioning artifacts.  These are more that just 'best practices' or conventions because certain mechanisms such as the [[community download page]] depend on the naming and semantics detailed below.  As detailed in sections below, the Spring Gradle build itself has expectations around versioning in order to determine (a) the build lifecycle, (b) where artifacts should be published, (c) whether maven central synchronization should occur, and more.  Therefore it is imperative that these rules are followed.
+Spring projects adhere to a strong set of rules for versioning artifacts.  These are more that just 'best practices' or conventions because certain mechanisms such as the [[community download page]] depend on the naming and semantics detailed below.  As detailed in sections below, the shared Gradle sources have expectations around versioning in order to determine (a) the build lifecycle, (b) where artifacts should be published, (c) whether maven central synchronization should occur, and more.  Therefore it is imperative that these rules are followed.
 
 ## Version structure
 
@@ -51,7 +51,7 @@ This is intentional.  In OSGi use cases, bundle versions have precedence based o
 
 ## org.springframework.build.Version
 
-You will notice that build scripts using the Spring Gradle build typically contain
+You will notice that build scripts using the shared Gradle sources typically contain
 
 `import org.springframework.build.Version`
 

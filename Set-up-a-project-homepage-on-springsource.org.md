@@ -7,7 +7,7 @@ back to [[release your project]]
 
 ## Process
 
-* Log into Drupal at http://www.springsource.org.  If you do not have an account, ask sysadmin at springsource dot org.
+* Log into Drupal at [[http://www.springsource.org]].  If you do not have an account, ask sysadmin at springsource dot org.
 * Go to 'create content'
 * Create a new page titled "[Project Name] Home"
 * Paste in, edit and save the [[sample springsource.org homepage template]]

@@ -4,14 +4,14 @@ This release process applies to all git-based projects built using the Spring Gr
 ## What you will need
 
 * A reasonably fast internet connection in order to publish artifacts
-* git 1.7.2 or better in order to clone, commit, tag and push version changes
-* git write access to the project being released in order to push version changes and tags
+* Git 1.7.2 or better in order to clone, commit, tag and push version changes
+* Git write access to the project being released in order to push version changes and tags
 * Access keys to dist.springframework.org and maven.springframework.org S3 buckets in order to publish dist zip and Maven artifacts
 * Key-based SSH authentication to static.springframework.org in order to publish docs
 * Membership in the 'springorg' group on static.springframework.org in order to have write access to docs directories
-* `$HOME/.gradle/gradle.properties` as per the [[sample buildmaster gradle.properties]]
+* A `$HOME/.gradle/gradle.properties` file as per the [[sample buildmaster gradle.properties]]
 * (GA releases only) Subversion 1.6.5 or better
-* (GA releases only) Local checkout of and write access to https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo
+* (GA releases only) Local checkout of and write access to https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo [[why?|Synchronize with Maven Central]]
 
 Contact sysadmin at springsource dot com for all permissions, s3 keys, or any other access-related issues.
 
@@ -20,7 +20,7 @@ Contact sysadmin at springsource dot com for all permissions, s3 keys, or any ot
 For clarity these below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 
 1. `git clone [[--recursive|git submodule essentials]] git@git.springsource.org:spring-integration/spring-integration.git && cd spring-integration` [[why do a fresh clone?]]
-1. edit `gradle.properties` and change `springIntegrationVersion` to the [[release version|spring project versioning]], e.g. `2.0.0.RC2`
+1. Edit `gradle.properties` and change `springIntegrationVersion` to the [[release version|spring project versioning]], e.g. `2.0.0.RC2`
 1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and [[verify artifacts before publication]]
 1. `git commit -am'Release version 2.0.0.RC2'`
 1. `git tag v2.0.0.RC2` based on [[best practices for tagging]]
@@ -28,6 +28,6 @@ For clarity these below use Spring Integration git URLs, versions, directories, 
 1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.0.0.BUILD-SNAPSHOT`
 1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
 1. `git push && git push --tags` [[why wait so long to push?]]
-1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"`
+1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"` in order to [synchronize with Maven Central]
 
 

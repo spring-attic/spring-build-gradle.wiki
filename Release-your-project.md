@@ -17,6 +17,9 @@ Contact sysadmin at springsource dot com for all permissions, S3 keys, or any ot
 
 ## Steps
 
+* *Is this is a new project undergoing its first release?  Stop and read [[initial release considerations]].*
+* *Is this a GA release? Stop and read [[GRADLE-34|https://issues.springframework.org/browse/GRADLE-34]]*.
+
 For clarity these below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 
 1. `git clone [[--recursive|git submodule essentials]] git@git.springsource.org:spring-integration/spring-integration.git` [[why do a fresh clone?]]

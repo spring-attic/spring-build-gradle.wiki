@@ -26,3 +26,8 @@ TODO
           * latest-ga link
           * 2.0.x (wildcard) link semantics
 - [ ] generate and check in the Gradle Wrapper
+
+
+- [ ] set up multi-project build
+    - [ ] settings.gradle
+- [ ] git submodule add /Users/cbeams/Work/spring-build/gradle buildSrc

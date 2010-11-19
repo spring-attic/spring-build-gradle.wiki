@@ -1,6 +1,6 @@
     This wiki is new and pages with TODO at top are stubs. Track [[GRADLE-1|https://issues.springframework.org/browse/GRADLE-1]] to be notified of draft completion.
 
-## What is the 'Shared Gradle Sources' project?
+## What is the *shared Gradle sources* project?
 
 The project repository is structured as a Gradle `[[buildSrc|http://www.gradle.org/0.9-rc-3/docs/userguide/userguide_single.html#sec:build_sources]]` directory, to be shared as a [[git submodule|git submodule essentials]]. The sources within contain tasks and plugins that address the project automation needs common to most Spring projects.  Participating Spring projects maintain a root `build.gradle` script that makes use of some or all of these tasks and plugins.
 

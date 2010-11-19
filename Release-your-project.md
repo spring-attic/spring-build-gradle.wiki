@@ -13,7 +13,7 @@ This release process applies to all git-based projects built using the Spring Gr
 * (GA releases only) Subversion 1.6.5 or better
 * (GA releases only) Local checkout of and write access to https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo [[why?|Synchronize with Maven Central]]
 
-Contact sysadmin at springsource dot com for all permissions, s3 keys, or any other access-related issues.
+Contact sysadmin at springsource dot com for all permissions, S3 keys, or any other access-related issues.
 
 ## Steps
 

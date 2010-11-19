@@ -28,6 +28,6 @@ For clarity these below use Spring Integration git URLs, versions, directories, 
 1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.0.0.BUILD-SNAPSHOT`
 1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
 1. `git push && git push --tags` [[why wait so long to push?]]
-1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"` in order to [synchronize with Maven Central]
+1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"` in order to [[synchronize with Maven Central]]
 
 

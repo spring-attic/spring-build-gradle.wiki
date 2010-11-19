@@ -17,10 +17,12 @@ This release process applies to all git-based Spring projects built using the sh
 
 ## Steps
 
-*Is this is a new project undergoing its first release?  You will need to:*
+### For initial release
 
-- [[Set up a project homepage on springsource.org]]
-- Understand the [[benign error on first upload to S3]]
+1. [[Set up a project homepage on springsource.org]]
+1. Understand the [[benign error on first upload to S3]]
+
+### For every release
 
 For clarity these below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 

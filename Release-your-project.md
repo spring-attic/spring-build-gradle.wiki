@@ -3,17 +3,17 @@ This release process applies to all git-based Spring projects built using the sh
 
 ## What you will need
 
+*Contact sysadmin at springsource dot com for permissions, S3 keys, or other access-related issues.*
+
 * A reasonably fast internet connection in order to publish artifacts
 * Git 1.7.2 or better in order to clone, commit, tag and push version changes
 * Git write access to the project being released in order to push version changes and tags
 * Access keys to dist.springframework.org and maven.springframework.org S3 buckets in order to publish dist zip and Maven artifacts
-* Key-based SSH authentication to static.springframework.org in order to publish docs
+* [[Key-based SSH authentication|Set up key-based SSH authentication]] to static.springframework.org in order to publish docs
 * Membership in the 'springorg' group on static.springframework.org in order to have write access to docs directories
 * A `$HOME/.gradle/gradle.properties` file as per the [[sample buildmaster gradle.properties]]
 * (GA releases only) Subversion 1.6.5 or better
 * (GA releases only) Local checkout of and write access to https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo [[why?|Synchronize with Maven Central]]
-
-Contact sysadmin at springsource dot com for all permissions, S3 keys, or any other access-related issues.
 
 ## Steps
 

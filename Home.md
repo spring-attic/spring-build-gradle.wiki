@@ -1,12 +1,10 @@
 ## What is the Spring Gradle build?
 
-In concrete terms, the Spring Gradle build consists of a single Gradle `[[buildSrc|http://www.gradle.org/0.9-rc-3/docs/userguide/userguide_single.html#sec:build_sources]]` directory shared across Spring projects as a [[git submodule|git submodule essentials]].  Over time, the effort will expand to include a number of independently maintained and released Gradle plugins; for the moment, all shared sources are within this single project and git repository.
+Structurally, the build is a Gradle `[[buildSrc|http://www.gradle.org/0.9-rc-3/docs/userguide/userguide_single.html#sec:build_sources]]` directory shared  as a [[git submodule|git submodule essentials]]. The sources within contain Gradle tasks and plugins that address the project automation needs common to most Spring open source projects.  Individual Spring projects maintain a root `build.gradle` script that makes use of some or all of those tasks and plugins.
 
-In more general terms, the project aims to provide comprehensive documentation for the infrastructure and practices involved in creating, maintaining and releasing Spring open source projects.  This is not always limited to Gradle-based builds.  For example, [[spring project versioning]] details the semantics of Spring project versions, which apply no matter the build system used.
+It is also a documentation effort.  The goal is to clearly explain all infrastructure, practices and processes involved in creating, maintaining and releasing Spring open source projects.  This includes topics not strictly Gradle-related; for example [[Spring project versioning]] information.
 
-Within this wiki you'll find quick start guides for developers operating the Gradle build, as well as for buildmasters creating new projects or migrating existing ones to Gradle; you'll learn how to find help, tips and tricks for using Gradle, and more.
-
-Please note that the Spring Gradle build is not a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with gradle]].
+Please note that this is *not* a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with Gradle]].
 
 ## How to get answers and help
 

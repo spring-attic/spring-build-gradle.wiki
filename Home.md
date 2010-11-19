@@ -13,7 +13,7 @@ Please note that this is not a general-purpose build for projects that *make use
 * Search this wiki for relevant terms
 * Browse the [[list of all wiki pages|https://github.com/SpringSource/spring-build-gradle/wiki/_pages]]
 * Search the [[build issue tracker|http://issues.springsource.org/browse/GRADLE]]
-* Ask questions on the forum/mailing list *TODO: which? provide link*
+* Ask questions on the forum/mailing list *TODO: which? provide link [[GRADLE-32|https://jira.springframework.org/browse/GRADLE-32]]*
 * File an issue if your question isn't answered
 
 ## Detailed documentation

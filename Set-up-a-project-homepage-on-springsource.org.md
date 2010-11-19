@@ -1,6 +1,3 @@
-
-## Set up a homepage on springsource.org
-
 ## Examples
 
 * http://www.springsource.org/spring-integration

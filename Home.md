@@ -75,6 +75,20 @@ Git submodules work well enough, but do have some quirks.  See [[git submodule t
 
 See [[support optional and provided dependencies]]
 
+### I'm seeing OutOfMemoryErrors for perm gen and/or heap space
+
+This is probably due to docbook processing being (a) memory intensive and (b) not (yet) forked.  See [[GRADLE-29|https://jira.springframework.org/browse/GRADLE-29]].
+
+In the meantime, simply run gradle with `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m'` to be safe.
+
+For example:
+
+`GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' $PROJECT_ROOT/gradlew build`
+
+For un*x users, it is recommended to add GRADLE_OPTS to your default gradle alias configuration:
+
+`alias gradle=GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' $PROJECT_ROOT/gradlew build`
+
 ### How can I keep up to date with this documentation?
 
 In any of the following ways:

@@ -14,7 +14,7 @@ Please note that the Spring Gradle build is not a general-purpose build for proj
 * Read the [[FAQ]]
 * Search this wiki for relevant terms
 * Browse the [[list of all wiki pages|https://github.com/SpringSource/spring-build-gradle/wiki/_pages]]
-* Search the [[build issue tracker||http://issues.springsource.org/browse/GRADLE]]
+* Search the [[build issue tracker|http://issues.springsource.org/browse/GRADLE]]
 * Ask questions on the forum/mailing list *TODO: which? provide link*
 * File an issue if your question isn't answered
 

@@ -11,18 +11,20 @@ Please note that the Spring Gradle build is not a general-purpose build for proj
 
 ## Detailed documentation
 
-*Build operators* use the build everyday.  *Build masters* maintain it and deal with project releases.
+*Build operators* are users of the build.  *Build masters* maintain it and deal with project releases.
 
 ### For build operators
 
-* [[Get started with an existing Gradle-based project]]
+* [[Get started developing with Gradle]]
 * Understand [[git submodule essentials]]
+* [[Gradle tips and tricks]] for effective use
 
 ### For build masters
 
-* [[Create a new Gradle-based project]]
-* [[Migrate an existing project from Maven to Gradle]]
-* [[Release process]]
+* [[Create your project]]
+* [[Migrate your project from Maven to Gradle]]
+* [[Keep your project build sources up to date]]
+* [[Release your project]]
 
 
 ## FAQ
@@ -45,7 +47,7 @@ Gradle provides a POM customization API as well, for cases where generated artif
 
 ### Does the Gradle build support OSGi metadata?
 
-Yes.  You can [[manage OSGi metadata with the Bundlor plugin]].
+Yes.  You can [[manage OSGi metadata]] using the Bundlor plugin.
 
 ### How do I install Gradle?  What version do I need?
 

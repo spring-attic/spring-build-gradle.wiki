@@ -69,7 +69,7 @@ Take a look at this class and its tests for details.
 
 
 ## See Also:
-* [[community download page]]
-* [[synchronize with maven central]]
-* [[springsource maven repositories]]
+* [[Community download page]]
+* [[Synchronize with maven central]]
+* [[Springsource maven repositories]]
 

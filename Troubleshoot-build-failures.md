@@ -4,7 +4,7 @@
 
 ### `type parameters of <T>T[] cannot be determined; no unique maximal instance exists for type`
 
-As occurred in http://build.springsource.org/browse/INT-TRUNK-3844:
+As occurred in [[http://build.springsource.org/browse/INT-TRUNK-3844]]:
 
     /opt/springsource/tcServer/bamboo/bamboo-home/xml-data/build-dir/INT-TRUNK/checkout/spring-integration-file/src/main/java/org/springframework/integration/file/remote/session/CachingSessionFactory.java:124: type parameters of <F>F[] cannot be determined; no unique maximal instance exists for type variable F with upper bounds F,java.lang.Object
                             return this.targetSession.ls(path);

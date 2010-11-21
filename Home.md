@@ -26,6 +26,7 @@ Please note that this is not a general-purpose build for projects that *make use
 * [[Get started]]
 * [[Use Gradle effectively]]
 * [[Use Git effectively]]
+* [[Troubleshoot build failures]]
 
 ### For build masters
 

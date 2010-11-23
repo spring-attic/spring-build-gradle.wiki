@@ -34,7 +34,12 @@ For clarity these below use Spring Integration git URLs, versions, directories, 
 1. `./gradlew uploadArchives` and [[verify artifacts after publication]]
 1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.0.0.BUILD-SNAPSHOT`
 1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
+1. (GA releases only): [[synchronize with Maven Central]]
+```bash
+cd $MAVEN_SYNC_REPO && svn stat | grep ? | cut -b8- | xargs svn add
+svn stat # ensure everything looks as it should
+svn commit -m"Spring Integration 2.0.0.RC2"
+```
 1. `git push && git push --tags` [[why wait so long to push?]]
-1. (GA releases only) `cd $MAVEN_SYNC_REPO && svn commit -m"Spring Integration 2.0.0.RC2"` in order to [[synchronize with Maven Central]]
 
 

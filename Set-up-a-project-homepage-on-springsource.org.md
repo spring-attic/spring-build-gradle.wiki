@@ -1,4 +1,4 @@
-back to [[release your project]]
+Go back to [[release your project]]
 
 ## Examples
 
@@ -15,3 +15,6 @@ back to [[release your project]]
 * Do not publish/promote the new page to the front page
 * Do a release announcement after the release is complete and publish that, linking to this page within.
 
+----
+
+Go back to [[release your project]]

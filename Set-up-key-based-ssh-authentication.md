@@ -1,4 +1,4 @@
-back to [[release your project]]
+Go back to [[release your project]]
 
 ## Get access
 You will first need an SSH account on the host in question. Contact sysadmin at springsource dot com for this.
@@ -19,3 +19,8 @@ Once you have an account you'll be able to log in via LDAP credentials.  Test th
 1. Log back in.  You should not be prompted for a password.
 
 If passwordless authentication does not work as detailed above, try using `ssh -v` when logging in.  It will give you details about the handshake and you can see where things are going wrong.  It's usually file permissioning problems in the .ssh directories.
+
+----
+
+
+Go back to [[release your project]]

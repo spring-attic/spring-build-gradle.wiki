@@ -1,4 +1,4 @@
-back to [[release your project]]
+Go back to [[release your project]]
 
 ----
 
@@ -68,3 +68,6 @@ The error:
         at java.lang.od.invoke(Method.java:597)
         at org.gradle.wrapper.BootstrapMain
 
+----
+
+Go back to [[release your project]]

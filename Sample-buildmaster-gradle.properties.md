@@ -11,4 +11,6 @@ mavenSyncRepoDir=/home/alice/sourceforge-sync-repo
 
 Where `mavenSyncRepoDir` is the checkout location for https://springframework.svn.sourceforge.net/svnroot/springframework/repos/repo
 
+----
+
 Go back to [[release your project]]

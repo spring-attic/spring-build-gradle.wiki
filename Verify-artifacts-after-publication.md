@@ -1,3 +1,5 @@
+Go back to [[release your project]]
+
 ## Docs
 
 ### Absolute URLs
@@ -65,3 +67,7 @@ Depending on release-type, your distribution zip file should be visible in one o
 * [[http://shrub.appspot.com/maven.springframework.org/release/org/springframework/integration/]]
 
 In the case of a GA release, artifacts should also have been written into your `mavenSyncRepoDir` (filesystem location specified in `$HOME/.gradle/gradle.properties`).  Run an `svn stat` in that directory to ensure the new artifacts are there.
+
+----
+
+Go back to [[release your project]]

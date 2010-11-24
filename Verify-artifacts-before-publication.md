@@ -34,6 +34,12 @@ For each reference format (`pdf`, `html`, `htmlsingle`):
 
 * Open and ensure content formatting, images, callouts, project versions are intact
 
+### Verify 'info' docs are up to date, contain current project version, etc
+
+* changelog.txt
+* readme.txt
+* license.txt
+
 ### Verify OSGi manifests if appropriate
 
 If your project uses the Bundlor plugin to write OSGi manifests, take a moment to expand one or two of your jars and ensure metadata is present as expected:

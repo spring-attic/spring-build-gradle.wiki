@@ -1,11 +1,14 @@
-
 During the [[release process|Release your project]], it is a good idea to manually sanity-check build artifacts before publishing them live.  The following is a not necessarily complete checklist of verifications you may wish to do.  This is an especially good idea if it is your first release or there have been major changes in the build since the last.
 
 ## Inspect maven artifacts
 
 ### Install Maven artifacts locally
 
-Run `gradle install` to generate and install Maven POMs and Jars into your local Maven cache at `$HOME/.m2/repository`
+1. Wipe out your project's Maven artifacts within your .m2 cache, e.g.:
+```bash
+rm -rf ~/.m2/repository/org/springframework/integration
+```
+2. Run `gradle install` to generate and install Maven POMs and Jars into your local Maven cache at `$HOME/.m2/repository`
 
 ### Ensure optional / provided dependencies show up correctly in poms
 

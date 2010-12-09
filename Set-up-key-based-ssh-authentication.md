@@ -6,8 +6,10 @@ Once you have an account you'll be able to log in via LDAP credentials.  Test th
 
 ## Generate a key
 
-1. Run `ssh-keygen` on your machine.  Hit enter when asked for a password.
+1. Run `ssh-keygen` on your machine.  Hit enter when asked for a passphrase.
 1. You should now have two files: `~/.ssh/id_rsa` and `~/.ssh/id_rsa.pub`
+
+*Note: going with an empty passphrase is not the most secure option.  See [[Github's own documentation on the matter|http://help.github.com/working-with-key-passphrases]] for more information on using a passphrase and using ssh-agent to avoid having to enter the passphrase on each authentication.*
 
 ## Install as an authorized key on the remote host
 1. Copy the contents of the .pub file

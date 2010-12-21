@@ -17,6 +17,8 @@ This release process applies to all git-based Spring projects built using the sh
 
 ## Steps
 
+_When releasing from your own machine, note that certain settings may be out of sync with those on the CI server.  For example, the CI server may explicitly specify JAVA_HOME pointing to a Java 5 JDK, ensuring Java 5 compatibility.  You may have Java 6 on your local box, and could therefore theoretically introduce Java 6-only syntax or classes without warning.  Normally, this will not be a problem as such changes are not usually made during a release.  Generally speaking, you may simply want to double check the configuration of your CI build to ensure you're in sync._
+
 ### For initial release
 
 1. [[Set up a project homepage on springsource.org]]

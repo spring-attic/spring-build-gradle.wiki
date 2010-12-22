@@ -47,6 +47,7 @@ Request a new project be set up for you at [[http://build.springsource.org]] at 
 In the Administration section for each of your build plans, set the 'Builder' to 'Script' and supply `gradlew` as the script.  See Screenshot below (TODO)
 
 Be sure to set JAVA_HOME to the specific JDK you wish to use.  Other builder configurations like Maven and Ant allow for setting the JDK explicitly, but as Gradle relies on Bamboo's generic 'script' support, we narrow the JDK through the environment.  The JAVA_HOME you specify will be picked up by the `gradlew` script.  If this is not set, you'll get whatever happens to be the `current` JDK on the build machine.  This is probably Java 6.  For projects that need to ensure compatibility with Java 5, setting JAVA_HOME is imperative.
+
 [[images/ci-builder.png]]
 
 

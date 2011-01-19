@@ -1,3 +1,5 @@
+_These instructions are in two sections: first, how to update the version of Gradle globally within the shared gradle sources.  Second, how to update individual projects to depend on that new buildSrc version, and thus use the new version of gradle._
+
 The Gradle wrapper configuration is stored within the `buildSrc` directory at `buildSrc/wrapper.gradle`.  This means that changes to the version of Gradle to use for the wrapper have a global effect -- all projects using the shared buildSrc directory will upgrade their Gradle version automatically whenever they update to the latest revision of the shared buildSrc directory.  This is generally considered a good thing, given that Gradle remains faithful to backward-compatibility.
 
 ## Steps for upgrading the shared Gradle version
@@ -28,6 +30,8 @@ We'll use spring-integration as an example project that uses the shared sources.
 1. `git push`
 
 The version of Gradle has now been upgraded for the shared sources.
+
+## Steps for upgrading individual projects to use a new version of the Shared gradle sources
 
 The next step is to update projects to depend on that new version of the shared sources, so that they start using the new version of Gradle.  We'll continue with Spring Integration as an example.
 

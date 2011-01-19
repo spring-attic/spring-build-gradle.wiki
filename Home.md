@@ -36,4 +36,8 @@ Please note that this is not a general-purpose build for projects that *make use
 * [[Keep your project build sources up to date]]
 * [[Release your project]]
 
+### For maintainers of the shared Gradle sources
+
+* [[Upgrade to a new version of Gradle]]
+
 

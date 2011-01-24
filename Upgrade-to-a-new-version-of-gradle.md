@@ -17,7 +17,8 @@ We'll use spring-integration as an example project that uses the shared sources.
 1. `git co master`
 1. `git pull` to make sure you have the very latest changes locally
 1. `vi wrapper.gradle` and change `gradleVersion` from `0.9` to `0.9.1`
-1. `cd .. & ./gradlew --version` to verify the change.  The new Gradle version (0.9.1) should download.
+1. `cd .. && ./gradlew wrapper`
+1. `./gradlew --version` to verify the change.  The new Gradle version (0.9.1) should download.
 1. `cd buildSrc`
 1. `git ci -am'Upgrade to Gradle 0.9.1 GA'`
 1. we want to push this change remote now, but first you'll need to make sure you have a pushUrl specified in your git config. `vi .git/config` and make the `"origin"` section look like the following:

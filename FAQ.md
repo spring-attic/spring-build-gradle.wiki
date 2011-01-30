@@ -1,5 +1,13 @@
 ## FAQ
 
+### Has SpringSource "switched to Gradle"?
+
+No.  Certain open-source projects managed by SpringSource have determined that Gradle best suits their specific needs, and therefore have ported their builds to use Gradle.  Most have chosen to use this 'shared Gradle sources' project for convenience and consistency.
+
+It has always been the case that SpringSource projects have used a variety of build systems and this will continue into the future.  For some teams, Ant and Ivy are the right choice; for others, Maven; for others still, Gradle.  We encourage project teams to do their own analysis of build frameworks and choose the one that suits their team and applications best.
+
+This project serves the needs of SpringSource-managed open-source projects that use Gradle.  It is not intended for use as a general purpose build system.  If you're reading this as an end user and are interested in using Gradle to build your own projects, see the [[Gradle documentation|http://www.gradle.org/documentation.html]].  With that said, you may nevertheless find it useful to see how the sources in this project have been structured.  We hope you find it useful to look around.
+
 ### Which projects currently use the shared Gradle sources?
 
 See [[Spring projects built with Gradle]].

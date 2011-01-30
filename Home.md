@@ -1,4 +1,4 @@
-    This wiki is new and pages with TODO at top are stubs. Track [[GRADLE-1|https://issues.springframework.org/browse/GRADLE-1]] to be notified of draft completion.
+*Pages with TODO at top are stubs. Track [[GRADLE-1|https://issues.springframework.org/browse/GRADLE-1]] to be notified of draft completion.*
 
 ## What is the *shared Gradle sources* project?
 
@@ -6,7 +6,7 @@ The project repository is structured as a Gradle `[[buildSrc|http://www.gradle.o
 
 It is also a documentation effort.  The goal is to clearly explain all infrastructure, practices and processes involved in creating, maintaining and releasing Spring open source projects.  This includes topics not strictly Gradle-related; for example [[Spring project versioning]] information.
 
-Please note that this is not a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with Gradle]].
+Please note that this is not a general-purpose build for projects that *make use of Spring*.  It is a common set of build sources for open-source [[Spring projects built with Gradle]].  The audience for this wiki is anyone that builds or maintains those projects. 
 
 ## How to get answers and help
 

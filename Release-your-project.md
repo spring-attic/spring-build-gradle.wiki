@@ -5,6 +5,7 @@ This release process applies to all git-based Spring projects built using the sh
 
 *Contact sysadmin at springsource dot com for permissions, S3 keys, or other access-related issues.*
 
+* Ability to connect to the VMware VPN in order to publish artifacts
 * A reasonably fast internet connection in order to publish artifacts
 * Git 1.7.2 or better in order to clone, commit, tag and push version changes
 * Git write access to the project being released in order to push version changes and tags
@@ -33,7 +34,7 @@ For clarity these below use Spring Integration git URLs, versions, directories, 
 1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and [[verify artifacts before publication]]
 1. `git commit -am'Release version 2.0.0.RC2'`
 1. `git tag v2.0.0.RC2` based on [[best practices for tagging]]
-1. `./gradlew uploadArchives` and [[verify artifacts after publication]]
+1. Connect to the VPN, `./gradlew uploadArchives` and [[verify artifacts after publication]]
 1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.0.0.BUILD-SNAPSHOT`
 1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
 1. (GA releases only): [[synchronize with Maven Central]]

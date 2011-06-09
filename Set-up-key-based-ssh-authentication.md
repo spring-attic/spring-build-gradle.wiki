@@ -16,7 +16,7 @@ Once you have an account you'll be able to log in via LDAP credentials.  Test th
 1. ssh into static.springframework.org
 1. Edit (or create if necessary) the file `~/.ssh/authorized_keys`
 1. Paste the contents of the .pub file within
-1. Ensure that the file is readable and writable only by owner. `chmod 600 ~/.ssh/authorized_keys` if necessary.
+1. Ensure that the file and the .ssh dir are readable and writable only by owner. `chmod 700 ~/.ssh ; chmod 600 ~/.ssh/authorized_keys` if necessary.
 1. Log out
 1. Log back in.  You should not be prompted for a password.
 

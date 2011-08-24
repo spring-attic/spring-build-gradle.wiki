@@ -1,4 +1,4 @@
-Scenario: a change has been made to the shared `buildSrc` submodule, and you need to update your project to make use of it.  We'll use Spring Integration as an example:
+Scenario: a change has been made to the shared `buildSrc` submodule, and as the project lead/maintainer, you need to update your project to make use of it.  We'll use Spring Integration as an example:
 
 Steps:
 

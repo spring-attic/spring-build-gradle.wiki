@@ -55,3 +55,70 @@ As per usual, this will push your local changes to the remote repository.  The r
 ### 7. Inform developers/contributors of the new changes
 
 Unfortunately, other developers will not automatically get the new `buildSrc` changes when they issue their next `git pull`.  Rather, they must also issue a `git submodule update`.  You can simply send an email to this effect.
+
+***
+
+### For Spring Integration committers: How to sync up to buildSrc updates
+
+After the SI project lead has sent the email mentioned in step 7 above, here's what you need to do.  Note that this is really just your usual day-to-day fork-based synchronization workflow, plus a `git submodule update` at the end:
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git fetch --all
+Fetching origin
+Fetching upstream
+remote: Counting objects: 198, done.
+remote: Compressing objects: 100% (35/35), done.
+remote: Total 119 (delta 77), reused 109 (delta 68)
+Receiving objects: 100% (119/119), 15.11 KiB, done.
+Resolving deltas: 100% (77/77), completed with 41 local objects.
+From https://github.com/SpringSource/spring-integration
+   ee0efee..a97ddfa  master     -> upstream/master`git merge upstream/master`
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git merge upstream/master
+Updating ee0efee..a97ddfa
+Fast-forward
+ build.gradle                                       |   15 ++--
+ buildSrc                                           |    2 +-
+ spring-integration-amqp/pom.xml                    |   88 +++++++++-----------
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git status
+# On branch master
+# Your branch is ahead of 'origin/master' by 8 commits.
+#
+# Changes not staged for commit:
+#   (use "git add <file>..." to update what will be committed)
+#   (use "git checkout -- <file>..." to discard changes in working directory)
+#
+#       modified:   buildSrc (new commits)
+#
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git submodule update
+Submodule path 'buildSrc': checked out 'db443164bf02a122f771a2bf4ed72df932779652'
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git status
+# On branch master
+# Your branch is ahead of 'origin/master' by 8 commits.
+#
+nothing to commit (working directory clean)
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git push origin
+Total 0 (delta 0), reused 0 (delta 0)
+To git@github.com:cbeams/spring-integration.git
+   ee0efee..a97ddfa  master -> master
+```
+
+```
+cbeams:~/Work/spring-integration/spring-integration[master]>$ git status
+# On branch master
+nothing to commit (working directory clean)
+```

@@ -6,9 +6,9 @@ Steps:
 
 you're now within the submodule, so all git commands are specific to the (buildSrc) submodule, not the parent (spring-integration) project
 
-### 2. `git checkout master`
+### 2. `git checkout master; git pull`
 
-this command updates your local copy of `buildSrc` to the latest changes.  Issue a `git log` at this point and review what the latest changes are.  You should see the features you're interested in toward the top of the log.
+These commands update your local copy of `buildSrc` to the latest changes.  Issue a `git log` at this point and review what the latest changes are.  You should see the features you're interested in toward the top of the log.
 
 ### 3. `cd ..`
 

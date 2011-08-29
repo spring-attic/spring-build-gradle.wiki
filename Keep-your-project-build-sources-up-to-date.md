@@ -48,7 +48,7 @@ This literally means that the `buildSrc` submodule has been updated to the latte
 
 This command tells git that you want the parent spring-integration project 'pinned' to the latest commit in your updated `buildSrc` directory.  It is, in effect, like calling `git add` on any other file.  Here, the `buildSrc` submodule is just treated as a kind of special file.
 
-### 6. `git push`
+### 6. `git commit; git push`
 
 As per usual, this will push your local changes to the remote repository.  The remote repository will now be pinned to the new `buildSrc` commit.
 

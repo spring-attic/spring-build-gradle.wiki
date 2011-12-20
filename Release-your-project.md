@@ -29,19 +29,19 @@ _When releasing from your own machine, note that certain settings may be out of 
 
 For clarity these below use Spring Integration git URLs, versions, directories, etc.  Replace these values as appropriate.
 
-1. `git clone [[--recursive|git submodule essentials]] git@git.springsource.org:spring-integration/spring-integration.git` [[why do a fresh clone?]]
-1. Edit `gradle.properties` and change `springIntegrationVersion` to the [[release version|spring project versioning]], e.g. `2.0.0.RC2`
+1. `git clone [[--recursive|git submodule essentials]] git@github.com:SpringSource/spring-integration.git` [[why do a fresh clone?]]
+1. Edit `gradle.properties` and change `springIntegrationVersion` to the [[release version|spring project versioning]], e.g. `2.1.0.RC2`
 1. `GRADLE_OPTS='-XX:MaxPermSize=1024m -Xmx1024m' ./gradlew build` and [[verify artifacts before publication]]
-1. `git commit -am'Release version 2.0.0.RC2'`
-1. `git tag v2.0.0.RC2` based on [[best practices for tagging]]
+1. `git commit -am'Release version 2.1.0.RC2'`
+1. `git tag v2.1.0.RC2` based on [[best practices for tagging]]
 1. Connect to the VPN, `./gradlew uploadArchives` and [[verify artifacts after publication]]
-1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.0.0.BUILD-SNAPSHOT`
-1. `git commit -am'Update version to 2.0.0.BUILD-SNAPSHOT'`
+1. Edit `gradle.properties` and change `springIntegrationVersion` to the next [[development version|spring project versioning]], e.g. `2.1.0.BUILD-SNAPSHOT`
+1. `git commit -am'Update version to 2.1.0.BUILD-SNAPSHOT'`
 1. (GA releases only): [[synchronize with Maven Central]]
 ```bash
 cd $MAVEN_SYNC_REPO && svn stat | grep ? | cut -b8- | xargs svn add
 svn stat # ensure everything looks as it should
-svn commit -m"Spring Integration 2.0.0.RC2"
+svn commit -m"Spring Integration 2.1.0.RELEASE"
 ```
 1. `git push && git push --tags` [[why wait so long to push?]]
 

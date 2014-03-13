@@ -1,4 +1,4 @@
-*Pages with TODO at top are stubs. Track [[GRADLE-1|https://issues.springframework.org/browse/GRADLE-1]] to be notified of draft completion.*
+This project is now defunct. See https://github.com/spring-projects/spring-framework/wiki/Gradle-build-and-release-FAQ for our current approach to publishing artifacts for Spring projects.
 
 ## What is the *shared Gradle sources* project?
 
@@ -40,5 +40,4 @@ Please note that this is not a general-purpose build for projects that *make use
 ### For maintainers of the shared Gradle sources
 
 * [[Upgrade to a new version of Gradle]]
-
 
